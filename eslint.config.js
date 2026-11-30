@@ -7,5 +7,5 @@ export default ts.config(js.configs.recommended, ...ts.configs.recommended, {
   files: ['src/**/*.{ts,tsx}'],
   languageOptions: { globals: globals.browser },
   plugins: { 'react-hooks': hooks },
-  rules: hooks.configs.recommended.rules
+  rules: hooks.configs.recommended.rules,
 })
